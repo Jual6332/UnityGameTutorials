@@ -15,6 +15,7 @@ captures/
 .cxx/
 *.aab
 *.apk
+My_project/*.apk
 output-metadata.json
 
 # IntelliJ
@@ -46,6 +47,7 @@ google-services.json
 
 # Unity and IDE generated project files
 *.csproj
+My_project/*.csproj
 *.unityproj
 *.sln
 *.suo
