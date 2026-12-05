@@ -16,6 +16,8 @@ captures/
 *.aab
 *.apk
 My_project/*.apk
+3DTapShooter/*.apk
+3DTapShooter/Builds/*.apk
 output-metadata.json
 
 # IntelliJ
